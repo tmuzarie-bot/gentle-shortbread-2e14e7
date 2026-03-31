@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cimas Creative Care Drive | Strategic Proposal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0A192F;
+            --teal: #14B8A6;
+            --gold: #D4AF37;
+            --bg: #F0F4F8;
+            --white: #ffffff;
+            --text: #1E293B;
+            --glass: rgba(255, 255, 255, 0.95);
+        }
+
+        * { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* Premium Parallax-Style Header */
+        header {
+            background: linear-gradient(135deg, rgba(10, 25, 47, 0.92), rgba(20, 184, 166, 0.4)), 
+                        url('https://tse3.mm.bing.net/th/id/OIP.snUbWPcbkPagj-OHdsQ1hgHaEI?rs=1&pid=ImgDetMain&o=7&rm=3');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--white);
+            padding: 160px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(90deg, var(--gold), var(--teal), var(--gold));
+        }
+
+        .header-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            margin: 0;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .header-content p {
+            font-size: 1.1rem;
+            color: var(--gold);
+            margin-top: 15px;
+            letter-spacing: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        /* Floating Brand Badge */
+        .brand-badge {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--navy);
+            color: var(--gold);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            z-index: 1000;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 1px solid var(--gold);
+        }
+
+        .wrapper {
+            max-width: 1100px;
+            margin: -80px auto 100px;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            padding: 80px;
+            border-radius: 12px;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        section { padding: 60px 0; border-bottom: 1px solid #E2E8F0; }
+        section:last-child { border: none; }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--navy);
+            font-size: 1.8rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            margin-bottom: 35px;
+        }
+
+        h2::before {
+            content: "";
+            width: 35px;
+            height: 4px;
+            background: var(--teal);
+            margin-right: 15px;
+            border-radius: 2px;
+        }
+
+        h3 { color: var(--teal); font-family: 'Montserrat', sans-serif; font-weight: 700; margin-top: 30px; }
+
+        .note-card {
+            background: linear-gradient(to right, #f8fafc, #ffffff);
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 6px solid var(--gold);
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+
+        .flex-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            border: 1px solid #EDF2F7;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            border-color: var(--teal);
+        }
+
+        .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background: var(--navy);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .tag-alt { background: var(--teal); }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 10px;
+            margin-top: 30px;
+        }
+
+        th { background: transparent; color: var(--navy); padding: 15px; text-align: left; font-weight: 800; border-bottom: 2px solid var(--navy); }
+        td { padding: 20px; background: #fff; border-top: 1px solid #EDF2F7; border-bottom: 1px solid #EDF2F7; }
+        td:first-child { border-left: 1px solid #EDF2F7; border-radius: 10px 0 0 10px; font-weight: 700; color: var(--teal); }
+        td:last-child { border-right: 1px solid #EDF2F7; border-radius: 0 10px 10px 0; }
+
+        footer {
+            background: var(--navy);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .footer-line {
+            width: 50px;
+            height: 2px;
+            background: var(--gold);
+            margin: 20px auto;
+        }
+
+        @media (max-width: 768px) {
+            .wrapper { padding: 40px 20px; margin: -40px 15px 40px; }
+            .header-content h1 { font-size: 2.2rem; }
+            header { padding: 100px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="brand-badge">SCARLET STRATEGY</div>
+
+<header>
+    <div class="header-content">
+        <h1>Cimas Creative Care Drive</h1>
+        <p>In Partnership with NAMA</p>
+    </div>
+</header>
+
+<div class="wrapper">
+    
+    <section>
+        <h2>1. Executive Summary</h2>
+        <p>This proposal outlines a strategic partnership between our organization and <strong>Cimas Medical Aid Society</strong> to launch a targeted marketing drive leveraging artists affiliated with the National Arts Merit Awards (NAMA).</p>
+        <ul>
+            <li>Drive medical aid registrations among artists.</li>
+            <li>Encourage group enrollment (bands, teams, and crews).</li>
+            <li>Position Cimas as the leading healthcare partner within the creative industry.</li>
+            <li>Extend brand influence to fan bases through authentic engagement.</li>
+        </ul>
+        <div class="note-card">
+            <strong>Strategic Note:</strong> We propose engaging Cimas to identify or customize packages for artists without guaranteed monthly income. This includes exploring advance payment models with specific incentives for quarterly or bi-annual commitments.
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Background & Opportunity</h2>
+        <p>Artists today are powerful influencers with strong, loyal audiences. However, a significant number of creatives operate without structured medical aid or insurance coverage.</p>
+        <p><strong>The NAMA 10:</strong> We have identified 10 key artists for this drive whose combined influence offers exceptional brand value and market penetration for Cimas.</p>
+    </section>
+
+    <section>
+        <h2>3. Objectives</h2>
+        <div class="flex-grid">
+            <div class="card">
+                <strong style="color:var(--teal); font-size: 1.2rem;">Industry Growth</strong>
+                <p>Increase medical aid registrations within the creative industry via specialized access.</p>
+            </div>
+            <div class="card">
+                <strong style="color:var(--teal); font-size: 1.2rem;">Youth Engagement</strong>
+                <p>Drive awareness and positive perception of Cimas among younger audiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>5. Value Proposition</h2>
+        <div class="flex-grid">
+            <div>
+                <h3>For Artists</h3>
+                <ul>
+                    <li>Reliable healthcare and insurance security.</li>
+                    <li>Exclusive branded wellness packages.</li>
+                    <li>Association with a trusted provider.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>For Cimas</h3>
+                <ul>
+                    <li>Direct access to influential market segments.</li>
+                    <li>Increased memberships and brand visibility.</li>
+                    <li>Strong cultural relevance and loyalty.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>6. Campaign Concept & Incentives</h2>
+        <p><strong>The Concept:</strong> A lifestyle-driven campaign where artists become ambassadors of health and wellness.</p>
+        
+        <div class="note-card">
+            <strong>Investment Efficiency:</strong> We suggest a budget for token of appreciation for high-profile ambassadors. Through our relationships, we have secured commitments at a discounted rate.
+        </div>
+
+        <h3>Wellness Starter Pack Items:</h3>
+        <div class="tag-container">
+            <span class="tag">Water Bottle</span>
+            <span class="tag">Diary</span>
+            <span class="tag">Lunch Box</span>
+            <span class="tag">Pen</span>
+            <span class="tag">Gift Bag</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>8. Activation & Communication</h2>
+        <p>In addition to digital platforms, we will make full use of <strong>Cimas premises</strong> for live activations and artist appearances to bridge the gap between digital influence and physical enrollment.</p>
+        <div class="tag-container">
+            <span class="tag tag-alt">Instagram & TikTok</span>
+            <span class="tag tag-alt">Live Activations</span>
+            <span class="tag tag-alt">PR Coverage</span>
+            <span class="tag tag-alt">Cimas Hub Pop-ups</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>11. Implementation Timeline</h2>
+        <div class="flex-grid" style="gap: 15px;">
+            <div class="card" style="padding: 20px;">
+                <strong>Phase 1: Week 2 April</strong>
+                <p>Artist Onboarding & Setup</p>
+            </div>
+            <div class="card" style="padding: 20px;">
+                <strong>Phase 2: Week 4 April</strong>
+                <p>Campaign Rollout & Launch</p>
+            </div>
+            <div class="card" style="padding: 20px;">
+                <strong>Phase 3: Ongoing</strong>
+                <p>Conversion & Monitoring</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>13. Measurement & KPIs</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Key Metric</th>
+                    <th>Strategic Target Focus</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Artist Registrations</td>
+                    <td>Individual artist sign-ups and medical onboarding.</td>
+                </tr>
+                <tr>
+                    <td>Group Enrollments</td>
+                    <td>Bands, teams, and technical crews registered.</td>
+                </tr>
+                <tr>
+                    <td>Digital Reach</td>
+                    <td>Total impressions and community hashtag engagement.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section style="text-align: center; border: none; padding-top: 60px;">
+        <h2 style="justify-content: center;">Final Conclusion</h2>
+        <p style="max-width: 700px; margin: 0 auto;">The <strong>Cimas Creative Care Drive</strong> is a strategic movement to integrate healthcare into the creative lifestyle, positioning Cimas as the guardian of Zimbabwean talent.</p>
+    </section>
+
+</div>
+
+<footer>
+    <div class="footer-line"></div>
+    <p style="font-weight: 800; letter-spacing: 2px;">SCARLET x NAMA</p>
+    <p style="font-size: 0.9rem; opacity: 0.7;">Strategic Proposal for Cimas Medical Aid Society &copy; 2026</p>
+</footer>
+
+</body>
+</html>
